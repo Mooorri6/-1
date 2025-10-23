@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="aeb499886bae4e4bbe73164984d96802" Name="Diagram1">
+        <EntityTypeShape EntityType="MasterFloorDBModel.Должности" Width="1.5" PointX="1.5" PointY="13.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Журнал_доступа" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Заявки" Width="1.5" PointX="3" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.История_поставок_материалов" Width="1.5" PointX="10" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.История_продаж" Width="1.5" PointX="5.25" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.История_рейтинга_партнеров" Width="1.5" PointX="3" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.История_стоимости_продукции" Width="1.5" PointX="5.25" PointY="18.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Материалы" Width="1.5" PointX="10" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Материалы_для_продукции" Width="1.5" PointX="12.25" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Партнеры" Width="1.5" PointX="0.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Пользователи" Width="1.5" PointX="8" PointY="12.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Поставщики" Width="1.5" PointX="7.75" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Продукция" Width="1.5" PointX="3" PointY="17" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Роли" Width="1.5" PointX="5.75" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Склады" Width="1.5" PointX="7.75" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Содержание_заявки" Width="1.5" PointX="5.25" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.Сотрудники" Width="1.5" PointX="0.75" PointY="1.125" IsExpanded="true" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Сотрудник__Состо__3E52440B" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Журнал_до__Id_em__6D0D32F4" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Заявки__Id_emloy__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Заявки__Id_partn__49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__История_п__Id_ap__6477ECF3" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Содержани__Id_ap__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__История_п__Id_pr__68487DD7" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__История_п__Id_wa__693CA210" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__История_р__Id_pa__5CD6CB2B" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__История_с__Artic__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Материалы__Id_ma__59063A47" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Материалы__Id_pr__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Материалы__Artic__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Пользоват__Id_ro__398D8EEE" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterFloorDBModel.FK__Содержани__Artic__5535A963" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="MasterFloorDBModel.sysdiagrams" Width="1.5" PointX="5.375" PointY="8.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
